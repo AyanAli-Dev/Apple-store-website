@@ -1,0 +1,270 @@
+/* -----------------------------
+   Global Styles
+------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  transition: all 0.4s ease;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #0071e3 !important;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://www.apple.com/v/home/aw/images/heroes/iphone-15-pro/hero_iphone15pro__e5xbgo5ffhg2_large.jpg') no-repeat center center/cover;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.hero-content .btn {
+  margin-top: 25px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  border-radius: 25px;
+  transition: background 0.3s;
+}
+
+.hero-content .btn:hover {
+  background-color: #0071e3;
+}
+
+/* Page Header */
+.page-header {
+  background: linear-gradient(to right, #000000a0, #000000a0), url('https://www.apple.com/v/home/aw/images/heroes/apple-watch-series-9/hero_apple_watch_series_9__d9blqx2x78mm_large.jpg') no-repeat center center/cover;
+  padding: 120px 0 80px;
+  color: white;
+}
+
+/* Product Grid */
+.product-card {
+  border: none;
+  transition: all 0.3s ease;
+  background: white;
+  border-radius: 15px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.product-card h5 {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.product-card p {
+  color: #777;
+}
+
+/* Buttons */
+.btn-dark {
+  background-color: #111;
+  border: none;
+}
+
+.btn-dark:hover {
+  background-color: #0071e3;
+}
+
+/* About Page */
+.about-section {
+  background-color: #fff;
+  padding: 80px 0;
+}
+
+.about-section h2 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  color: #555;
+}
+
+/* Testimonials */
+.testimonial {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.testimonial:hover {
+  transform: translateY(-5px);
+}
+
+/* Contact Page */
+.contact-info p {
+  margin-bottom: 10px;
+}
+
+.form-control {
+  border-radius: 10px;
+}
+
+/* Cart */
+.summary-box {
+  background-color: #fff;
+  border-radius: 15px;
+}
+
+.table img {
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+
+  .product-card {
+    margin-bottom: 20px;
+  }
+}
+
+.video-container {
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.video-container video {
+  object-fit: cover;
+  width: 100%;
+  height: 450px; /* portrait style */
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover video {
+  transform: scale(1.05);
+}
+
+/* ---------- PREMIUM FOOTER ---------- */
+.premium-footer {
+  background: linear-gradient(180deg, #000, #050505);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 -5px 20px rgba(255, 255, 255, 0.05);
+}
+
+.premium-footer h3 {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.footer-link {
+  color: #bbb;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #fff;
+}
+
+.social-links a {
+  color: #bbb;
+  font-size: 1.4rem;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #fff;
+  text-shadow: 0 0 15px #fff;
+}
+
+/* Small text */
+.premium-footer p {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 10px;
+}
